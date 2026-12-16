@@ -1,0 +1,9 @@
+.git
+**/.env
+**/.env.*
+**/*.original
+/store.sql
+/store.zip
+/readme.txt
+**/node_modules
+**/vendor
