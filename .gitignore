@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+*.original
+/store.sql
+/store.zip
+/readme.txt
+/vendor/
+/node_modules/
